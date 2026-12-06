@@ -1,0 +1,232 @@
+/* تنسيقات صفحة منصات التعلم الإلكتروني */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Tahoma, Arial, sans-serif;
+    background: #f3f7fc;
+    color: #26364a;
+    line-height: 1.9;
+    font-size: 17px;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.hero {
+    padding: 55px 20px 45px;
+    text-align: center;
+    color: white;
+    background: linear-gradient(135deg, #164e86, #287bb5 60%, #7655b8);
+}
+
+.eyebrow {
+    margin: 0 0 8px;
+    color: #dcecff;
+    font-size: 15px;
+}
+
+.hero h1 {
+    margin: 0;
+    font-size: clamp(28px, 5vw, 42px);
+}
+
+.hero-text {
+    margin: 10px 0 22px;
+    font-size: 18px;
+}
+
+.hero-actions {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+button {
+    border: 0;
+    border-radius: 9px;
+    padding: 12px 22px;
+    background: #f4b942;
+    color: #172b43;
+    font-family: inherit;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+button:hover {
+    transform: translateY(-2px);
+    opacity: 0.92;
+}
+
+.secondary-btn {
+    background: white;
+    color: #164e86;
+}
+
+.welcome-message {
+    min-height: 30px;
+    margin: 12px 0 0;
+    font-weight: bold;
+    color: #fff4ce;
+}
+
+.page-content {
+    width: min(1000px, calc(100% - 32px));
+    margin: 28px auto;
+    padding: 30px;
+    background: white;
+    border-radius: 16px;
+    box-shadow: 0 8px 28px rgba(30, 65, 100, 0.08);
+}
+
+.student-info {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 8px 20px;
+    padding: 18px;
+    background: #eef5fc;
+    border-right: 5px solid #287bb5;
+    border-radius: 10px;
+}
+
+.student-info p {
+    margin: 3px 0;
+}
+
+h2 {
+    margin-top: 34px;
+    padding: 9px 14px;
+    color: #164e86;
+    background: #edf5fc;
+    border-right: 5px solid #7655b8;
+    border-radius: 7px;
+    font-size: 24px;
+}
+
+h3 {
+    margin: 22px 0 5px;
+    color: #7655b8;
+    font-size: 19px;
+}
+
+p {
+    text-align: right;
+}
+
+img {
+    display: block;
+    width: min(100%, 720px);
+    height: auto;
+    margin: 24px auto;
+    border-radius: 13px;
+    box-shadow: 0 5px 18px rgba(25, 55, 90, 0.15);
+}
+
+ul {
+    padding-right: 28px;
+}
+
+li {
+    margin: 7px 0;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+    overflow: hidden;
+    border-radius: 8px;
+}
+
+th, td {
+    border: 1px solid #d5e1ee;
+    padding: 12px;
+    text-align: center;
+}
+
+th {
+    background: #1d6399;
+    color: white;
+}
+
+tr:nth-child(even) {
+    background: #f1f6fb;
+}
+
+a {
+    color: #1769a6;
+    font-weight: bold;
+}
+
+hr {
+    border: 0;
+    border-top: 1px solid #dce6f0;
+    margin: 25px 0;
+}
+
+.site-footer {
+    padding: 20px;
+    text-align: center;
+    color: #eaf3ff;
+    background: #164e86;
+}
+
+body.dark-mode {
+    background: #172536;
+    color: #e8eef6;
+}
+
+body.dark-mode .page-content {
+    background: #223449;
+}
+
+body.dark-mode .student-info,
+body.dark-mode h2,
+body.dark-mode tr:nth-child(even) {
+    background: #2d455e;
+    color: #edf5ff;
+}
+
+body.dark-mode h3,
+body.dark-mode a {
+    color: #b9d9ff;
+}
+
+body.dark-mode th {
+    background: #345f86;
+}
+
+body.dark-mode td {
+    border-color: #52677c;
+}
+
+@media (max-width: 600px) {
+    body {
+        font-size: 16px;
+    }
+
+    .hero {
+        padding: 38px 15px 30px;
+    }
+
+    .page-content {
+        width: calc(100% - 20px);
+        margin: 12px auto;
+        padding: 17px;
+    }
+
+    h2 {
+        font-size: 21px;
+    }
+
+    table {
+        font-size: 14px;
+    }
+
+    th, td {
+        padding: 8px 5px;
+    }
+}
